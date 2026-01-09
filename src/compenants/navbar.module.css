@@ -1,0 +1,14 @@
+.nav {
+  display: flex;
+  gap: 20px;
+  padding: 10px;
+}
+
+.link {
+    text-decoration: none;
+    color: black;
+}
+
+.link:hover {
+ color: red;
+}
